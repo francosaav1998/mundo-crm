@@ -10,9 +10,11 @@
     "lint": "eslint",
     "test": "node --test",
     "seed": "node prisma/seed.js",
+    "mcp": "node mcp/server.mjs",
     "postinstall": "prisma generate"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "@prisma/client": "^6.19.3",
     "@supabase/ssr": "^0.12.0",
     "@supabase/supabase-js": "^2.108.2",
